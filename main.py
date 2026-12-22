@@ -1,7 +1,10 @@
 """Mosquito one-liner: time, place in room, bite spot, under 100 chars."""
 import os
 
-LINE = '3:07 a.m., behind your left ear by the cracked window: I bit the one spot both hands miss.'
+LINE = (
+    "3:07 a.m., behind your left ear by the cracked window: "
+    "I bit the one spot both hands miss."
+)
 
 
 # Mock Judge revision: 3:07, cracked window, behind left ear in 90 chars.
